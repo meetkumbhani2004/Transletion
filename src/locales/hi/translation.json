@@ -1,0 +1,93 @@
+{
+  "navbar": {
+    "home": "मुख्य पृष्ठ",
+    "menu": "हमारे स्टूल",
+    "about": "हमारे बारे में",
+    "contact": "संपर्क",
+    "terms": "नियम और शर्तें"
+  },
+  "home": {
+    "welcome": "वुडन क्राफ्ट में आपका स्वागत है",
+    "tagline": "वर्कशॉप, ऑफिस और घरों के लिए वुडन क्राफ्ट।"
+  },
+  "about": {
+    "title": "हमारे बारे में",
+    "text": "इंडस्ट्रियल स्टूल्स हब में, हम विभिन्न उद्देश्यों के लिए प्रीमियम गुणवत्ता वाले स्टूल्स में विशेषज्ञ हैं। हमारे उत्पादों को मजबूती, आराम और आधुनिक डिज़ाइन के साथ बनाया जाता है।"
+  },
+  "contact": {
+    "title": "संपर्क करें",
+    "text": "किसी भी पूछताछ के लिए, कृपया नीचे दिया गया फॉर्म भरें या support@stoolhub.com पर हमसे संपर्क करें।"
+  },
+  "terms": {
+    "title": "नियम और शर्तें",
+    "paragraphs": [
+      "हमारी वेबसाइट का उपयोग और हमारे उत्पाद खरीदकर, आप रिटर्न, वारंटी और गोपनीयता नीति से संबंधित हमारे नियमों और शर्तों को स्वीकार करते हैं।",
+      "सभी उत्पाद उपलब्धता पर निर्भर हैं, और कीमतें बिना पूर्व सूचना के बदल सकती हैं।",
+      "एक बार ऑर्डर की पुष्टि हो जाने पर, शिपमेंट के बाद इसे रद्द नहीं किया जा सकता। कृपया चेकआउट से पहले अपना ऑर्डर ध्यान से जांचें।",
+      "हम आपकी गोपनीयता की रक्षा करने और आपके व्यक्तिगत डेटा को सुरक्षित रखने के लिए प्रतिबद्ध हैं।"
+    ]
+  },
+  "menu": {
+    "title": "वुडन क्राफ्ट मेनू",
+    "wooden.toy.car": "वुडन टॉय कार",
+    "wooden.toy.car.desc": "हाथ से बनी वुडन टॉय कार।",
+    "wooden.toy.car.price": "₹१६०",
+    "hand.carved.frame": "हैंड-कार्व्ड फ्रेम",
+    "hand.carved.frame.desc": "बारीक नक्काशी वाला वुडन फ्रेम।",
+    "hand.carved.frame.price": "₹२५०",
+    "wooden.cutting.board": "वुडन कटिंग बोर्ड",
+    "wooden.cutting.board.desc": "प्रीमियम गुणवत्ता वाला वुडन बोर्ड।",
+    "wooden.cutting.board.price": "₹१८०",
+    "wooden.photo.stand": "वुडन फोटो स्टैंड",
+    "wooden.photo.stand.desc": "अपनी यादों को स्टाइल से प्रदर्शित करें।",
+    "wooden.photo.stand.price": "₹१२०",
+    "decorative.wooden.box": "सजावटी वुडन बॉक्स",
+    "decorative.wooden.box.desc": "स्मृतियों के लिए सजावटी बॉक्स।",
+    "decorative.wooden.box.price": "₹३००",
+    "tree.slice.coaster": "ट्री स्लाइस कोस्टर",
+    "tree.slice.coaster.desc": "ग्रामीण प्राकृतिक वुड कोस्टर।",
+    "tree.slice.coaster.price": "₹८०",
+    "wooden.key.holder": "वुडन की होल्डर",
+    "wooden.key.holder.desc": "दीवार पर लगाने वाला की ऑर्गनाइज़र।",
+    "wooden.key.holder.price": "₹१५०",
+    "handmade.wooden.clock": "हैंडमेड वुडन घड़ी",
+    "handmade.wooden.clock.desc": "ग्रामीण दीवार घड़ी।",
+    "handmade.wooden.clock.price": "₹४५०",
+    "wooden.wall.hanging": "वुडन वॉल हैंगिंग",
+    "wooden.wall.hanging.desc": "कलात्मक दीवार सजावट।",
+    "wooden.wall.hanging.price": "₹३५०",
+    "wooden.candle.holder": "वुडन कैंडल होल्डर",
+    "wooden.candle.holder.desc": "सुरुचिपूर्ण वुडन मोमबत्ती स्टैंड।",
+    "wooden.candle.holder.price": "₹१००",
+    "wooden.pen.holder": "वुडन पेन होल्डर",
+    "wooden.pen.holder.desc": "सरल और स्टाइलिश डेस्क ऑर्गनाइज़र।",
+    "wooden.pen.holder.price": "₹९०",
+    "wooden.jewelry.stand": "वुडन ज्वेलरी स्टैंड",
+    "wooden.jewelry.stand.desc": "अपनी ज्वेलरी को सुरुचिपूर्ण तरीके से प्रदर्शित करें।",
+    "wooden.jewelry.stand.price": "₹२२०",
+    "wooden.plant.pot": "वुडन प्लांट पॉट",
+    "wooden.plant.pot.desc": "प्राकृतिक वुडन प्लांटर।",
+    "wooden.plant.pot.price": "₹१७०",
+    "wooden.bookend": "वुडन बुकएंड",
+    "wooden.bookend.desc": "पुस्तकों को वुड की मिठास के साथ रखें।",
+    "wooden.bookend.price": "₹२००",
+    "wooden.utensil.holder": "वुडन बर्तन होल्डर",
+    "wooden.utensil.holder.desc": "अपने रसोई के बर्तनों को व्यवस्थित करें।",
+    "wooden.utensil.holder.price": "₹१६०",
+    "wooden.puzzle": "वुडन पज़ल",
+    "wooden.puzzle.desc": "मनोरंजक और शैक्षणिक पज़ल।",
+    "wooden.puzzle.price": "₹१३०",
+    "mini.wooden.drawer": "मिनी वुडन ड्रॉअर",
+    "mini.wooden.drawer.desc": "छोटी आवश्यक वस्तुओं को व्यवस्थित करें।",
+    "mini.wooden.drawer.price": "₹२४०",
+    "wooden.tray": "वुडन ट्रे",
+    "wooden.tray.desc": "वस्तुओं को वुड की सुरुचिता के साथ ले जाएँ।",
+    "wooden.tray.price": "₹१८०",
+    "wooden.napkin.holder": "वुडन नैपकिन होल्डर",
+    "wooden.napkin.holder.desc": "स्टाइलिश टेबल नैपकिन होल्डर।",
+    "wooden.napkin.holder.price": "₹११०",
+    "wooden.coaster.set": "वुडन कोस्टर सेट",
+    "wooden.coaster.set.desc": "प्राकृतिक वुड कोस्टर का सेट।",
+    "wooden.coaster.set.price": "₹१५०"
+  }
+}

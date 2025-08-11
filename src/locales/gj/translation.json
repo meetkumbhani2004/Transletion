@@ -1,0 +1,93 @@
+{
+  "navbar": {
+    "home": "મુખ્ય પૅજ",
+    "menu": "અમારા સ્ટૂલ્સ",
+    "about": "અમારા વિષે",
+    "contact": "સંપર્ક",
+    "terms": "શરતો અને નિયમો"
+  },
+  "home": {
+    "welcome": "વુડન ક્રાફ્ટમાં આપનું સ્વાગત છે",
+    "tagline": "વર્કશોપ, ઓફિસ અને ઘરો માટે વુડન ક્રાફ્ટ."
+  },
+  "about": {
+    "title": "અમારા વિષે",
+    "text": "ઇન્ડસ્ટ્રિયલ સ્ટૂલ્સ હબમાં, અમે વિવિધ હેતુઓ માટે પ્રીમિયમ ગુણવત્તાના સ્ટૂલ્સમાં નિષ્ણાત છીએ. અમારા ઉત્પાદનો મજબૂતી, આરામ અને આધુનિક ડિઝાઇનને ધ્યાનમાં રાખીને બનાવવામાં આવે છે."
+  },
+  "contact": {
+    "title": "સંપર્ક કરો",
+    "text": "કોઈપણ પૂછપરછ માટે, કૃપા કરીને નીચેનો ફોર્મ ભરો અથવા support@stoolhub.com પર અમારો સંપર્ક કરો."
+  },
+  "terms": {
+    "title": "નિયમો અને શરતો",
+    "paragraphs": [
+      "અમારી વેબસાઇટનો ઉપયોગ કરીને અને અમારા ઉત્પાદનો ખરીદી કરીને, તમે રિટર્ન, વોરંટી અને પ્રાઇવસી પોલિસી સંબંધિત અમારા નિયમો અને શરતોને સ્વીકારો છો.",
+      "બધા ઉત્પાદનો ઉપલબ્ધતાના આધારે છે, અને કિંમતો પૂર્વ સૂચના વિના બદલાઈ શકે છે.",
+      "એક વખત ઓર્ડરની પુષ્ટિ થયા બાદ, શિપમેન્ટ પછી તેને રદ કરી શકાશે નહીં. કૃપા કરીને ચેકઆઉટ કરતા પહેલા તમારો ઓર્ડર ધ્યાનથી તપાસો.",
+      "અમે તમારી ગોપનીયતાની સુરક્ષા કરવા અને તમારા વ્યક્તિગત ડેટાને સુરક્ષિત રાખવા માટે પ્રતિબદ્ધ છીએ."
+    ]
+  },
+  "menu": {
+    "title": "વુડન ક્રાફ્ટ મેનુ",
+    "wooden.toy.car": "વુડન ટોય કાર",
+    "wooden.toy.car.desc": "હાથથી બનાવેલી વુડન ટોય કાર.",
+    "wooden.toy.car.price": "₹૧૬૦",
+    "hand.carved.frame": "હેન્ડ-કાર્વ્ડ ફ્રેમ",
+    "hand.carved.frame.desc": "બારીક કોતરણીવાળી વુડન ફ્રેમ.",
+    "hand.carved.frame.price": "₹૨૫૦",
+    "wooden.cutting.board": "વુડન કટિંગ બોર્ડ",
+    "wooden.cutting.board.desc": "પ્રીમિયમ ગુણવત્તાવાળું વુડન બોર્ડ.",
+    "wooden.cutting.board.price": "₹૧૮૦",
+    "wooden.photo.stand": "વુડન ફોટો સ્ટેન્ડ",
+    "wooden.photo.stand.desc": "તમારી યાદોને સ્ટાઇલથી પ્રદર્શિત કરો.",
+    "wooden.photo.stand.price": "₹૧૨૦",
+    "decorative.wooden.box": "સજાવટી વુડન બોક્સ",
+    "decorative.wooden.box.desc": "સ્મૃતિઓ માટે શણગારેલું બોક્સ.",
+    "decorative.wooden.box.price": "₹૩૦૦",
+    "tree.slice.coaster": "ટ્રી સ્લાઈસ કોસ્ટર",
+    "tree.slice.coaster.desc": "ગ્રામીણ કુદરતી વુડ કોસ્ટર.",
+    "tree.slice.coaster.price": "₹૮૦",
+    "wooden.key.holder": "વુડન કી હોલ્ડર",
+    "wooden.key.holder.desc": "દિવાલ પર લગાડવાનો કી ઓર્ગેનાઈઝર.",
+    "wooden.key.holder.price": "₹૧૫૦",
+    "handmade.wooden.clock": "હેન્ડમેડ વુડન ઘડિયાળ",
+    "handmade.wooden.clock.desc": "અવિનાશી ગ્રામીણ દિવાલ ઘડિયાળ.",
+    "handmade.wooden.clock.price": "₹૪૫૦",
+    "wooden.wall.hanging": "વુડન વોલ હેંગિંગ",
+    "wooden.wall.hanging.desc": "કલાત્મક દિવાલ સજાવટ વસ્તુ.",
+    "wooden.wall.hanging.price": "₹૩૫૦",
+    "wooden.candle.holder": "વુડન કેન્ડલ હોલ્ડર",
+    "wooden.candle.holder.desc": "એલેગન્ટ વુડન મોમબત્તી સ્ટેન્ડ.",
+    "wooden.candle.holder.price": "₹૧૦૦",
+    "wooden.pen.holder": "વુડન પેન હોલ્ડર",
+    "wooden.pen.holder.desc": "સરળ અને સ્ટાઇલિશ ડેસ્ક ઓર્ગેનાઈઝર.",
+    "wooden.pen.holder.price": "₹૯૦",
+    "wooden.jewelry.stand": "વુડન જ્વેલરી સ્ટેન્ડ",
+    "wooden.jewelry.stand.desc": "તમારી જ્વેલરીને એલેગન્સથી પ્રદર્શિત કરો.",
+    "wooden.jewelry.stand.price": "₹૨૨૦",
+    "wooden.plant.pot": "વુડન પ્લાન્ટ પોટ",
+    "wooden.plant.pot.desc": "કુદરતી વુડન પ્લાન્ટર.",
+    "wooden.plant.pot.price": "₹૧૭૦",
+    "wooden.bookend": "વુડન બુકએન્ડ",
+    "wooden.bookend.desc": "પુસ્તકોને વુડનની મીઠાશ સાથે રાખો.",
+    "wooden.bookend.price": "₹૨૦૦",
+    "wooden.utensil.holder": "વુડન વાસણ હોલ્ડર",
+    "wooden.utensil.holder.desc": "તમારા રસોડાના વાસણો ગોઠવો.",
+    "wooden.utensil.holder.price": "₹૧૬૦",
+    "wooden.puzzle": "વુડન પઝલ",
+    "wooden.puzzle.desc": "મનોરંજક અને શૈક્ષણિક પઝલ.",
+    "wooden.puzzle.price": "₹૧૩૦",
+    "mini.wooden.drawer": "મિની વુડન ડ્રોઅર",
+    "mini.wooden.drawer.desc": "નાના આવશ્યક સામાનને ગોઠવો.",
+    "mini.wooden.drawer.price": "₹૨૪૦",
+    "wooden.tray": "વુડન ટ્રે",
+    "wooden.tray.desc": "વસ્તુઓને વુડનની એલેગન્સ સાથે લઈ જાઓ.",
+    "wooden.tray.price": "₹૧૮૦",
+    "wooden.napkin.holder": "વુડન નૅપકિન હોલ્ડર",
+    "wooden.napkin.holder.desc": "સ્ટાઇલિશ ટેબલ નૅપકિન હોલ્ડર.",
+    "wooden.napkin.holder.price": "₹૧૧૦",
+    "wooden.coaster.set": "વુડન કોસ્ટર સેટ",
+    "wooden.coaster.set.desc": "કુદરતી વુડ કોસ્ટરનો સેટ.",
+    "wooden.coaster.set.price": "₹૧૫૦"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "navbar": {
+    "home": "Home",
+    "menu": "Our Woods",
+    "about": "About Us",
+    "contact": "Contact",
+    "terms": "Terms & Conditions"
+  },
+  "home": {
+    "welcome": "Welcome to Wooden Craft",
+    "tagline": "Wooden craft for workshops, offices, and homes."
+  },
+  "about": {
+    "title": "About Us",
+    "text": "At Industrial Stools Hub, we specialize in premium quality stools for various purposes. Our products are crafted with durability, comfort, and modern design in mind."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "text": "For any inquiries, please fill out the form below or reach us at support@stoolhub.com"
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "paragraphs": [
+      "By using our website and purchasing our products, you agree to our terms and conditions regarding returns, warranty, and privacy policy.",
+      "All products are subject to availability, and prices may change without prior notice.",
+      "Orders once confirmed cannot be canceled after shipment. Please review your order carefully before checkout.",
+      "We are committed to protecting your privacy and ensuring your personal data is secure."
+    ]
+  },
+  "menu": {
+    "title": "Wooden Craft Menu",
+    "wooden.toy.car": "Wooden Toy Car",
+    "wooden.toy.car.desc": "Hand-crafted wooden toy car.",
+    "wooden.toy.car.price": "₹160",
+    "hand.carved.frame": "Hand-Carved Frame",
+    "hand.carved.frame.desc": "Intricately carved wooden frame.",
+    "hand.carved.frame.price": "₹120",
+    "wooden.cutting.board": "Wooden Cutting Board",
+    "wooden.cutting.board.desc": "Premium quality wooden board.",
+    "wooden.cutting.board.price": "₹136",
+    "wooden.photo.stand": "Wooden Photo Stand",
+    "wooden.photo.stand.desc": "Display your memories stylishly.",
+    "wooden.photo.stand.price": "₹360",
+    "decorative.wooden.box": "Decorative Wooden Box",
+    "decorative.wooden.box.desc": "Embellished box for keepsakes.",
+    "decorative.wooden.box.price": "₹536",
+    "tree.slice.coaster": "Tree Slice Coaster",
+    "tree.slice.coaster.desc": "Rustic natural wood coaster.",
+    "tree.slice.coaster.price": "₹356",
+    "wooden.key.holder": "Wooden Key Holder",
+    "wooden.key.holder.desc": "Wall-mount key organizer.",
+    "wooden.key.holder.price": "₹836",
+    "handmade.wooden.clock": "Handmade Wooden Clock",
+    "handmade.wooden.clock.desc": "Timeless rustic wall clock.",
+    "handmade.wooden.clock.price": "₹836",
+    "wooden.wall.hanging": "Wooden Wall Hanging",
+    "wooden.wall.hanging.desc": "Artistic wall decor piece.",
+    "wooden.wall.hanging.price": "₹362",
+    "wooden.candle.holder": "Wooden Candle Holder",
+    "wooden.candle.holder.desc": "Elegant wooden candle stand.",
+    "wooden.candle.holder.price": "₹356",
+    "wooden.pen.holder": "Wooden Pen Holder",
+    "wooden.pen.holder.desc": "Simply stylish desk organizer.",
+    "wooden.pen.holder.price": "₹356",
+    "wooden.jewelry.stand": "Wooden Jewelry Stand",
+    "wooden.jewelry.stand.desc": "Display your jewelry with elegance.",
+    "wooden.jewelry.stand.price": "₹356",
+    "wooden.plant.pot": "Wooden Plant Pot",
+    "wooden.plant.pot.desc": "Natural wooden planter.",
+    "wooden.plant.pot.price": "₹356",
+    "wooden.bookend": "Wooden Bookend",
+    "wooden.bookend.desc": "Hold books with wooden charm.",
+    "wooden.bookend.price": "₹356",
+    "wooden.utensil.holder": "Wooden Utensil Holder",
+    "wooden.utensil.holder.desc": "Organize your kitchen utensils.",
+    "wooden.utensil.holder.price": "₹360",
+    "wooden.puzzle": "Wooden Puzzle",
+    "wooden.puzzle.desc": "Fun and educational puzzle.",
+    "wooden.puzzle.price": "₹356",
+    "mini.wooden.drawer": "Mini Wooden Drawer",
+    "mini.wooden.drawer.desc": "Store small essentials neatly.",
+    "mini.wooden.drawer.price": "₹356",
+    "wooden.tray": "Wooden Tray",
+    "wooden.tray.desc": "Carry items with wooden elegance.",
+    "wooden.tray.price": "₹346",
+    "wooden.napkin.holder": "Wooden Napkin Holder",
+    "wooden.napkin.holder.desc": "Stylish table napkin holder.",
+    "wooden.napkin.holder.price": "₹356",
+    "wooden.coaster.set": "Wooden Coaster Set",
+    "wooden.coaster.set.desc": "Set of natural wood coasters.",
+    "wooden.coaster.set.price": "₹369"
+  }
+}

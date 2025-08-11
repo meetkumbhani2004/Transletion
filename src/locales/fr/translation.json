@@ -1,0 +1,74 @@
+{
+  "navbar": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "about": "À propos",
+    "contact": "Contact",
+    "terms": "Conditions générales"
+  },
+  "home": {
+    "welcome": "Bienvenue chez Wooden Craft",
+    "tagline": "Artisanat en bois pour ateliers, bureaux et maisons."
+  },
+  "about": {
+    "title": "À propos de nous",
+    "text": "Chez Industrial Stools Hub, nous sommes spécialisés dans les tabourets de qualité supérieure pour divers usages. Nos produits sont conçus dans un souci de durabilité, de confort et de design moderne"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "text": "Pour toute question, veuillez remplir le formulaire ci-dessous ou nous contacter à l'adresse support@stoolhub.com"
+  },
+"terms": {
+  "title": "Termes et Conditions",
+  "paragraphs": [
+    "En utilisant notre site Web et en achetant nos produits, vous acceptez nos termes et conditions concernant les retours, la garantie et la politique de confidentialité.",
+    "Tous les produits sont soumis à disponibilité, et les prix peuvent changer sans préavis.",
+    "Une fois la commande confirmée, elle ne peut pas être annulée après l'expédition. Veuillez vérifier attentivement votre commande avant de valider l'achat.",
+    "Nous nous engageons à protéger votre vie privée et à garantir la sécurité de vos données personnelles."
+  ]
+},
+
+  "menu": {
+    "title": "Menu d'artisanat en bois",
+  "wooden.toy.car": "Voiture jouet en bois",
+  "wooden.toy.car.desc": "Voiture jouet en bois faite à la main.",
+  "hand.carved.frame": "Cadre sculpté à la main",
+  "hand.carved.frame.desc": "Cadre en bois finement sculpté.",
+  "wooden.cutting.board": "Planche à découper en bois",
+  "wooden.cutting.board.desc": "Planche en bois de qualité supérieure.",
+  "wooden.photo.stand": "Support photo en bois",
+  "wooden.photo.stand.desc": "Exposez vos souvenirs avec style.",
+  "decorative.wooden.box": "Boîte décorative en bois",
+  "decorative.wooden.box.desc": "Boîte ornée pour souvenirs.",
+  "tree.slice.coaster": "Dessous de verre en tranche d’arbre",
+  "tree.slice.coaster.desc": "Dessous de verre rustique en bois naturel.",
+  "wooden.key.holder": "Porte-clés en bois",
+  "wooden.key.holder.desc": "Organisateur mural pour clés.",
+  "handmade.wooden.clock": "Horloge en bois faite main",
+  "handmade.wooden.clock.desc": "Horloge murale rustique intemporelle.",
+  "wooden.wall.hanging": "Décoration murale en bois",
+  "wooden.wall.hanging.desc": "Pièce décorative artistique.",
+  "wooden.candle.holder": "Bougeoir en bois",
+  "wooden.candle.holder.desc": "Bougeoir élégant en bois.",
+  "wooden.pen.holder": "Porte-stylo en bois",
+  "wooden.pen.holder.desc": "Organisateur de bureau simple et élégant.",
+  "wooden.jewelry.stand": "Présentoir à bijoux en bois",
+  "wooden.jewelry.stand.desc": "Exposez vos bijoux avec élégance.",
+  "wooden.plant.pot": "Pot de plante en bois",
+  "wooden.plant.pot.desc": "Pot de plante naturel en bois.",
+  "wooden.bookend": "Serre-livres en bois",
+  "wooden.bookend.desc": "Maintenez vos livres avec charme.",
+  "wooden.utensil.holder": "Porte-ustensiles en bois",
+  "wooden.utensil.holder.desc": "Organisez vos ustensiles de cuisine.",
+  "wooden.puzzle": "Puzzle en bois",
+  "wooden.puzzle.desc": "Puzzle amusant et éducatif.",
+  "mini.wooden.drawer": "Mini tiroir en bois",
+  "mini.wooden.drawer.desc": "Rangez les petits essentiels.",
+  "wooden.tray": "Plateau en bois",
+  "wooden.tray.desc": "Transportez avec élégance.",
+  "wooden.napkin.holder": "Porte-serviettes en bois",
+  "wooden.napkin.holder.desc": "Porte-serviettes de table élégant.",
+  "wooden.coaster.set": "Ensemble de dessous de verre en bois",
+  "wooden.coaster.set.desc": "Ensemble de dessous de verre en bois naturel."}
+
+}
